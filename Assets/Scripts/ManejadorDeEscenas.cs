@@ -34,6 +34,7 @@ public class ManejadorDeEscenas : MonoBehaviour {
         if (nivelActual >= 4) //Final de niveles
         {
         //Debug.Log("No hay más niveles");
+        AudioManager.instance.PlaySFX("wingame");
         ManejadorDeEscenas.Instance.LoadScene("EndGame");
         }
         else

@@ -9,7 +9,9 @@ public class MainMenuController : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
             //SceneManager.LoadScene("Level1");
             if (win)
+            {
             ManejadorDeEscenas.Instance.AvanzarNivel(true);
+            }
             else
             ManejadorDeEscenas.Instance.AvanzarNivel(false);
     }

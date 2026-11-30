@@ -148,7 +148,8 @@ public class PlayerController : MonoBehaviour
                 
             if (takestudent && takestar)
                 {
-                AudioManager.instance.PlaySFX("Level_Complete");
+                //Nivel completado
+                AudioManager.instance.PlaySFX("winlevel");
                 StartCoroutine(EsperarYActuar(3f, true));
                 }            
             }

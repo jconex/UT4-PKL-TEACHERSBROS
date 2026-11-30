@@ -32,6 +32,8 @@ public Dictionary<string, AudioClip> musicClips = new Dictionary<string, AudioCl
     sfxClips["Level_Complete"] = Resources.Load<AudioClip>("Music/Level_Complete");
     sfxClips["Alumno ayudado"] = Resources.Load<AudioClip>("Music/sonidoayudaalumno");
     sfxClips["Teletransporte"] = Resources.Load<AudioClip>("Music/Jingle_Achievement");
+    sfxClips["winlevel"] = Resources.Load<AudioClip>("Music/WinGame enlevel");
+    sfxClips["wingame"] = Resources.Load<AudioClip>("Music/WinGame engame");
     
     }
     // Método privado para cargar la música de fondo directamente desde las carpetas
