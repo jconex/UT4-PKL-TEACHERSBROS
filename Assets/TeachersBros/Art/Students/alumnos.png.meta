@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 9cdf056435f739646a1783a196d4778a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9015201772521317590
+    second: alumnos_0
+  - first:
+      213: -942532074257146607
+    second: alumnos_1
+  - first:
+      213: 6647493463189150243
+    second: alumnos_2
+  - first:
+      213: -1299105616993258562
+    second: alumnos_3
+  - first:
+      213: 1076054692383319080
+    second: alumnos_4
+  - first:
+      213: 9077656988608858034
+    second: alumnos_5
+  - first:
+      213: -6148136394559055421
+    second: alumnos_6
+  - first:
+      213: -8221058176171872304
+    second: alumnos_7
+  - first:
+      213: 468795297532094391
+    second: alumnos_8
+  - first:
+      213: 2178122428018942468
+    second: alumnos_9
+  - first:
+      213: -2438615796831077494
+    second: alumnos_10
+  - first:
+      213: 2117946789882651029
+    second: alumnos_11
+  - first:
+      213: 707508391177130396
+    second: alumnos_12
+  - first:
+      213: 6803558409577134381
+    second: alumnos_13
+  - first:
+      213: -5349323680294091199
+    second: alumnos_14
+  - first:
+      213: -8321553427313688032
+    second: alumnos_15
+  - first:
+      213: -8099054343760253774
+    second: alumnos_16
+  - first:
+      213: 7034682382574275520
+    second: alumnos_17
+  - first:
+      213: -3509361402148405840
+    second: alumnos_18
+  - first:
+      213: 52722165522132201
+    second: alumnos_19
+  - first:
+      213: 2872275101156305258
+    second: alumnos_20
+  - first:
+      213: 2175336286853308659
+    second: alumnos_21
+  - first:
+      213: 8698476050309697837
+    second: alumnos_22
+  - first:
+      213: -3310637568389060274
+    second: alumnos_23
+  - first:
+      213: -8565924544685040206
+    second: alumnos_24
+  - first:
+      213: 8969966710707327434
+    second: alumnos_25
+  - first:
+      213: 6986034304273238976
+    second: alumnos_26
+  - first:
+      213: -4549265424268813737
+    second: alumnos_27
+  - first:
+      213: 5483091243669557106
+    second: alumnos_28
+  - first:
+      213: -3686771091153890854
+    second: alumnos_29
+  - first:
+      213: -4571437914865487271
+    second: alumnos_30
+  - first:
+      213: -4077771693563237484
+    second: alumnos_31
+  - first:
+      213: 384333148051775085
+    second: alumnos_32
+  - first:
+      213: 6354907814631219082
+    second: alumnos_33
+  - first:
+      213: 5338807298173830843
+    second: alumnos_34
+  - first:
+      213: 4250673805808316988
+    second: alumnos_35
+  - first:
+      213: -8905504133467308572
+    second: alumnos_36
+  - first:
+      213: -372698303232608865
+    second: alumnos_37
+  - first:
+      213: -8847778743092007504
+    second: alumnos_38
+  - first:
+      213: 3351070886966461289
+    second: alumnos_39
+  - first:
+      213: 1043374311824754451
+    second: alumnos_40
+  - first:
+      213: -7106552312361962203
+    second: alumnos_41
+  - first:
+      213: -3189941090377790830
+    second: alumnos_42
+  - first:
+      213: 4308600341220055947
+    second: alumnos_43
+  - first:
+      213: 4226708702816239399
+    second: alumnos_44
+  - first:
+      213: 579171995711406125
+    second: alumnos_45
+  - first:
+      213: -2547490347134355942
+    second: alumnos_46
+  - first:
+      213: 8543244665852382072
+    second: alumnos_47
+  - first:
+      213: 8382469149095294394
+    second: alumnos_48
+  - first:
+      213: 3572161817749554591
+    second: alumnos_49
+  - first:
+      213: -1922197840449620352
+    second: alumnos_50
+  - first:
+      213: 2254317485180848195
+    second: alumnos_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: alumnos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 323
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4ea9d5f3e6c1d70800000000000000
+      internalID: 9015201772521317590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 925
+        width: 280
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d9d7c72147be2f0800000000000000
+      internalID: -942532074257146607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 923
+        width: 293
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ade18b514a04c50800000000000000
+      internalID: 6647493463189150243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_3
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1140
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3f6650356a8fde0800000000000000
+      internalID: -1299105616993258562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_4
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1115
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8246662aa0aeeee00800000000000000
+      internalID: 1076054692383319080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_5
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 943
+        width: 274
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b78fd68fe05afd70800000000000000
+      internalID: 9077656988608858034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_6
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1116
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c918abf58e6daaa0800000000000000
+      internalID: -6148136394559055421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_7
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1108
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df6473552fe8ed80800000000000000
+      internalID: -8221058176171872304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_8
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1115
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b726cdd6de718600800000000000000
+      internalID: 468795297532094391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_9
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1078
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402616fdece3a3e10800000000000000
+      internalID: 2178122428018942468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_10
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1028
+        width: 12
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b3a366adb482ed0800000000000000
+      internalID: -2438615796831077494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_11
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 930
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59162205265746d10800000000000000
+      internalID: 2117946789882651029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_12
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 923
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9198bb122391d900800000000000000
+      internalID: 707508391177130396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 611
+        width: 295
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d297773a3581b6e50800000000000000
+      internalID: 6803558409577134381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_14
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 620
+        width: 301
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1464c77647263c5b0800000000000000
+      internalID: -5349323680294091199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_15
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 624
+        width: 305
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02288815f37e38c80800000000000000
+      internalID: -8321553427313688032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_16
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 875
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bce5972cf06a9f80800000000000000
+      internalID: -8099054343760253774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_17
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 614
+        width: 289
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbc9090b5630a160800000000000000
+      internalID: 7034682382574275520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 829
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd3a7ce56e3c4fc0800000000000000
+      internalID: -3509361402148405840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 761
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec6cbbb78e4bb000800000000000000
+      internalID: 52722165522132201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_20
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 603
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69ee9d8cfe5cd720800000000000000
+      internalID: 2872275101156305258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_21
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 616
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0a8e4d3d8503e10800000000000000
+      internalID: 2175336286853308659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 296
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21d3f991e137b870800000000000000
+      internalID: 8698476050309697837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_23
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 278
+        width: 327
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e496b1c0ca04e02d0800000000000000
+      internalID: -3310637568389060274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_24
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 520
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd9f35c209bf1980800000000000000
+      internalID: -8565924544685040206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_25
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 280
+        width: 313
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac11acec239bb7c70800000000000000
+      internalID: 8969966710707327434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_26
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 514
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb46e6af2163f060800000000000000
+      internalID: 6986034304273238976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_27
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 316
+        width: 283
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a9d7d1333cdd0c0800000000000000
+      internalID: -4549265424268813737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_28
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 481
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f8af97f6ad71c40800000000000000
+      internalID: 5483091243669557106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_29
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 481
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1d797d935f5dcc0800000000000000
+      internalID: -3686771091153890854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_30
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 483
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952b0bbdf6dfe80c0800000000000000
+      internalID: -4571437914865487271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_31
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 481
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b250aef38d867c0800000000000000
+      internalID: -4077771693563237484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_32
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 485
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e980d36fc655500800000000000000
+      internalID: 384333148051775085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_33
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 450
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f9277dcfa213850800000000000000
+      internalID: 6354907814631219082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_34
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 369
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb60ae393f0471a40800000000000000
+      internalID: 5338807298173830843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_35
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 377
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32334b2e4d6dfa30800000000000000
+      internalID: 4250673805808316988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_36
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 371
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed78ea8c2b496480800000000000000
+      internalID: -8905504133467308572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_37
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 318
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95fd6b2ed8e3daf0800000000000000
+      internalID: -372698303232608865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_38
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 256
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdafb65c10663580800000000000000
+      internalID: -8847778743092007504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_39
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 294
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9630aca8735618e20800000000000000
+      internalID: 3351070886966461289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_40
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 292
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3170518986fca7e00800000000000000
+      internalID: 1043374311824754451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_41
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 292
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5253fe3f254706d90800000000000000
+      internalID: -7106552312361962203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_42
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 281
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a0c95ba7d0bb3d0800000000000000
+      internalID: -3189941090377790830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_43
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 297
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b5c81be293bcb30800000000000000
+      internalID: 4308600341220055947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_44
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 271
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ff960db2948aa30800000000000000
+      internalID: 4226708702816239399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_45
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 273
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d208b3c8cd1a90800800000000000000
+      internalID: 579171995711406125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_46
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 307
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16f156c60f75acd0800000000000000
+      internalID: -2547490347134355942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_47
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 0
+        width: 297
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bc16172c3bf8670800000000000000
+      internalID: 8543244665852382072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_48
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 246
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5fe746743845470800000000000000
+      internalID: 8382469149095294394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_49
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 234
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f950d234f3ed29130800000000000000
+      internalID: 3572161817749554591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_50
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 244
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0863af39f3bf255e0800000000000000
+      internalID: -1922197840449620352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alumnos_51
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 230
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34808231fc1f84f10800000000000000
+      internalID: 2254317485180848195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      alumnos_0: 9015201772521317590
+      alumnos_1: -942532074257146607
+      alumnos_10: -2438615796831077494
+      alumnos_11: 2117946789882651029
+      alumnos_12: 707508391177130396
+      alumnos_13: 6803558409577134381
+      alumnos_14: -5349323680294091199
+      alumnos_15: -8321553427313688032
+      alumnos_16: -8099054343760253774
+      alumnos_17: 7034682382574275520
+      alumnos_18: -3509361402148405840
+      alumnos_19: 52722165522132201
+      alumnos_2: 6647493463189150243
+      alumnos_20: 2872275101156305258
+      alumnos_21: 2175336286853308659
+      alumnos_22: 8698476050309697837
+      alumnos_23: -3310637568389060274
+      alumnos_24: -8565924544685040206
+      alumnos_25: 8969966710707327434
+      alumnos_26: 6986034304273238976
+      alumnos_27: -4549265424268813737
+      alumnos_28: 5483091243669557106
+      alumnos_29: -3686771091153890854
+      alumnos_3: -1299105616993258562
+      alumnos_30: -4571437914865487271
+      alumnos_31: -4077771693563237484
+      alumnos_32: 384333148051775085
+      alumnos_33: 6354907814631219082
+      alumnos_34: 5338807298173830843
+      alumnos_35: 4250673805808316988
+      alumnos_36: -8905504133467308572
+      alumnos_37: -372698303232608865
+      alumnos_38: -8847778743092007504
+      alumnos_39: 3351070886966461289
+      alumnos_4: 1076054692383319080
+      alumnos_40: 1043374311824754451
+      alumnos_41: -7106552312361962203
+      alumnos_42: -3189941090377790830
+      alumnos_43: 4308600341220055947
+      alumnos_44: 4226708702816239399
+      alumnos_45: 579171995711406125
+      alumnos_46: -2547490347134355942
+      alumnos_47: 8543244665852382072
+      alumnos_48: 8382469149095294394
+      alumnos_49: 3572161817749554591
+      alumnos_5: 9077656988608858034
+      alumnos_50: -1922197840449620352
+      alumnos_51: 2254317485180848195
+      alumnos_6: -6148136394559055421
+      alumnos_7: -8221058176171872304
+      alumnos_8: 468795297532094391
+      alumnos_9: 2178122428018942468
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
